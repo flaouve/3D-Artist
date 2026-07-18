@@ -1,0 +1,14 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Blender backup files (fallback if not using LFS, but good to ignore or keep tracked. Usually .blend1 is a backup, we can choose to ignore or track it. Let's not ignore since we added it to LFS, but we can ignore session files)
+*.blend@
+*.blends
+quit.blend
+@.blend
+
+# Local configuration / temporary files
+.blend1.temp
+.blend2.temp
+.blend.crash.txt
