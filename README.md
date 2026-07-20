@@ -6,9 +6,12 @@ Blender üzerinde tasarladığım tüm 3D modelleri, nesneleri ve oyun varlıkla
 
 Repodaki modellerin organizasyonu aşağıdaki gibidir:
 
-*   **[Alpha-9 MTF logo](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Alpha-9%20MTF%20logo)**: SCP evrenindeki Mobil Görev Gücü (MTF) Alpha-9 ("Last Hope") logosunun 3D modeli ve görseli.
+*   **[Alpha-9 MTF logo](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Alpha-9%20MTF%20logo)**: SCP evrenindeki Mobil Görev Gücü (MTF) Alpha-9 ("Last Hope") logosunun 3D modeli (v1 ve v2 sürümleri dahil) ve render görseli.
+*   **[Cute Ghost](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Cute%20Ghost)**: Sevimli bir hayalet karakterinin 3D modelleri (v1 ve v2) ve render görselleri.
 *   **[Ethics Committee](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Ethics%20Committee)**: SCP Etik Kurulu logosunun v1, v2 ve v3 model varyasyonları ve render görseli.
+*   **[Law Logo](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Law%20Logo)**: Adalet/Hukuk temalı logo tasarımları (v1 ve v2) ve render görseli.
 *   **[Omega-1 MTF logo](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Omega-1%20MTF%20logo)**: SCP evrenindeki Mobil Görev Gücü (MTF) Omega-1 ("Laws of Left-Hand") logosunun 3D tasarımı ve görseli.
+*   **[Titan-1 MTF logo](file:///home/flaouve/Projects/scp%20sl/Map/Blender/Titan-1%20MTF%20logo)**: MTF Titan-1 temalı logo tasarımları (v1, v2, v3 ve v4) ve render görseli.
 
 ## 🛠️ Kullanılan Teknolojiler & Araçlar
 
